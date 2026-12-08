@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:27:06.948547Z",
+  "generated_at": "2026-12-08T17:39:32.894326Z",
   "summary": {
     "healthy": 3,
     "total": 5,
@@ -11,35 +11,35 @@
       "url": "https://github.com/rubak714",
       "status": 200,
       "healthy": true,
-      "checked_at": "2026-12-07T18:27:04.995458Z"
+      "checked_at": "2026-12-08T17:39:30.901263Z"
     },
     {
       "name": "Azure IaC Foundation",
       "url": "https://github.com/rubak714/azure-iac-foundation",
       "status": 404,
       "healthy": false,
-      "checked_at": "2026-12-07T18:27:05.177137Z"
+      "checked_at": "2026-12-08T17:39:31.055067Z"
     },
     {
       "name": "Enterprise AD Lab",
       "url": "https://github.com/rubak714/enterprise-helpdesk-ad-lab",
       "status": 200,
       "healthy": true,
-      "checked_at": "2026-12-07T18:27:06.081862Z"
+      "checked_at": "2026-12-08T17:39:32.004625Z"
     },
     {
       "name": "DevOps Platform",
       "url": "https://github.com/rubak714/devops-production-platform",
       "status": 200,
       "healthy": true,
-      "checked_at": "2026-12-07T18:27:06.853496Z"
+      "checked_at": "2026-12-08T17:39:32.824505Z"
     },
     {
       "name": "TryHackMe Profile",
       "url": "https://tryhackme.com/p/Birdybird00",
       "status": 429,
       "healthy": false,
-      "checked_at": "2026-12-07T18:27:06.948353Z"
+      "checked_at": "2026-12-08T17:39:32.894088Z"
     }
   ]
 }
