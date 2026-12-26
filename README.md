@@ -41,8 +41,7 @@ A team that brings me in gets one person who keeps the systems steady, helps the
 
 | | |
 |---|---|
-| 📍 **Location** | Cologne, Germany |
-| 🗓 **Notice period** | 2 weeks |
+| 📍 **Location** | Bonn, Germany |
 | 🇩🇪 **German** | B1, actively working towards B2 |
 | 🇬🇧 **English** | C1 |
 | 🔄 **Relocation** | Possible within Germany |
@@ -70,7 +69,7 @@ A team that brings me in gets one person who keeps the systems steady, helps the
 ### 📊 My Current Status
 
 [![Profile](https://img.shields.io/badge/Profile-Administration%20%C2%B7%20Support%20%C2%B7%20Data%20%C2%B7%20ML%20Research-1a7a3a?style=flat-square&logoColor=white)](https://www.linkedin.com/in/rubkp110/)
-[![Location](https://img.shields.io/badge/Location-Cologne%2C%20Germany-1a3a5a?style=flat-square)](https://www.linkedin.com/in/rubkp110/)
+[![Location](https://img.shields.io/badge/Location-Bonn%2C%20Germany-1a3a5a?style=flat-square)](https://www.linkedin.com/in/rubkp110/)
 [![AZ-104](https://img.shields.io/badge/AZ--104-Certified%20Aug%202026-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/9A3AB87CB930C9A4?sharingId=540EF4559245D902)
 [![Terraform](https://img.shields.io/badge/Terraform%20Associate-Certified%20Jun%202026-5835CC?style=flat-square&logo=terraform&logoColor=white)](https://www.credly.com/badges/4cbcf82b-53d2-4b27-b8a3-acea9ab9c0d6)
 [![AZ-900](https://img.shields.io/badge/AZ--900-Certified%20May%202026-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/D7BB95205F89A886?sharingId=540EF4559245D902)
