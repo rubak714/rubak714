@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1600&color=7AB8E8&center=true&vCenter=true&width=720&lines=Administration+%C2%B7+Support+%C2%B7+Data+%C2%B7+Research;CloudOps+%C2%B7+MLOps+%C2%B7+LLMOps+%7C+IT+Operations+%2B+AI;M.Sc.+Communication+Systems+%26+Networks+%7C+TH+Koeln;AZ-104+%C2%B7+AZ-900+%C2%B7+Terraform+Associate+certified;Steady+systems.+Clear+data.+Tested+models.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1600&color=7AB8E8&center=true&vCenter=true&width=720&lines=Graduate+AI+%26+Automation+Engineer;Administration+%C2%B7+Support+%C2%B7+Data+%C2%B7+Research;CloudOps+%C2%B7+MLOps+%C2%B7+LLMOps+%7C+IT+Operations+%2B+AI;M.Sc.+Communication+Systems+%26+Networks+%7C+TH+Koeln;AZ-104+%C2%B7+AZ-900+%C2%B7+Terraform+Associate+certified;Steady+systems.+Clear+data.+Tested+models.)](https://git.io/typing-svg)
 
 ![terminal](assets/terminal.svg)
 
@@ -6,7 +6,9 @@
 
 ### 👤 About
 
-**I keep systems running, make data usable, and put machine learning to the test.**
+**Graduate AI & Automation Engineer. I turn machine learning foundations into tested, explainable AI workflows.**
+
+I also keep systems running, make data usable, and put machine learning to the test.
 
 Administration, support, data analysis and research usually sit in four different teams. I have hands-on practice in all four, and I treat them as one job: find out what is really happening, fix it, and write it down.
 
@@ -36,6 +38,7 @@ A team that brings me in gets one person who keeps the systems steady, helps the
 | 🖥️ **IT administration and support** | Active Directory, Microsoft 365, Windows Server and Linux, helpdesk and ticketing | [enterprise-helpdesk-ad-lab](https://github.com/rubak714/enterprise-helpdesk-ad-lab) |
 | 🌐 **Networks** | Routing, switching, VLANs, network automation | M.Sc. Communication Systems and Networks, five Cisco Networking Academy courses, Detecon network automation lab |
 | 📊 **Data analysis** | Data cleaning and preparation, missing-data handling, statistical evaluation, data platforms | M.Sc. thesis on Demographic and Health Surveys data, IBM Data Analysis with Python, [azure-data-platform-terraform](https://github.com/rubak714/azure-data-platform-terraform) |
+| 🔎 **Applied AI and automation** | Answers with checked sources, explainable models, workflows that leave the decision to a person | [ask-your-pdfs](https://github.com/rubak714/ask-your-pdfs), [handofflens](https://github.com/rubak714/handofflens), [spam-detector-api](https://github.com/rubak714/spam-detector-api), [invoice-review-desk](https://github.com/rubak714/invoice-review-desk) |
 | 🧪 **MLOps and LLMOps** | Experiment tracking, model registration, prompt versioning, CI for ML code, AI agents and MCP | [azure-mlops-llmops-platform](https://github.com/rubak714/azure-mlops-llmops-platform), [fairness-audit-ai](https://github.com/rubak714/fairness-audit-ai) |
 | 🤖 **Machine learning research** | Benchmarking and evaluation of ML methods, generative models | M.Sc. thesis (grade 1.5), 2 peer-reviewed publications |
 
@@ -169,7 +172,21 @@ Kubernetes tasks in a network automation lab (AI/MLOps epic), Python test automa
 
 > Projects built end to end and documented, from IT administration and cloud infrastructure to data platforms and machine learning evaluation.
 
-#### ⭐ Featured Projects
+#### 🤖 Featured AI Projects
+
+| Project | Stack | What it solves | Measured result | Main limit |
+|---|---|---|---|---|
+| 🔎 [**ask-your-pdfs**](https://github.com/rubak714/ask-your-pdfs) | Python · Ollama · Chroma · SQLite · FastAPI | Answers questions about your own PDF files on your own computer, and marks the sentence that proves the answer | 26 of 30 questions about a 1,125-page manual answered correctly, and all 8 unanswerable ones refused | Small test. An order hidden in a PDF can still change an answer |
+| 🔁 [**handofflens**](https://github.com/rubak714/handofflens) | Python · pandas · Streamlit | Finds cases that get stuck between two teams and writes a one-page weekly brief | In 24,644 real, anonymous IT cases, 5% of the handoffs caused 65% of all the waiting | Public data from 2016, never tried in a company |
+| 🎣 [**spam-detector-api**](https://github.com/rubak714/spam-detector-api) | Python · scikit-learn · FastAPI · Docker | Decides whether a text message is a scam, and shows which words led to the verdict | 90% of 2,859 reported modern scams caught, 6 of 901 real personal messages flagged by mistake | English only, and the modern bank and delivery notices are generated |
+| 🧾 [**invoice-review-desk**](https://github.com/rubak714/invoice-review-desk) | Python · Flask · SQLite | Compares invoices with purchase orders and leaves the decision to a person. Clear rules, no AI model. [Browser demo](https://rubak714.github.io/invoice-review-desk/) | Six kinds of mismatch explained, 140 automated tests | Invented invoices, no real users |
+| 🧪 [**azure-mlops-llmops-platform**](https://github.com/rubak714/azure-mlops-llmops-platform) | Python · MLflow · scikit-learn · GitHub Actions | Tracks training runs, versions prompts and checks for drift, with a threshold before anything is promoted | The usual text score ranked the worst of four prompts first, so four measures are combined | Small sample data, and an offline stand-in for the language model |
+
+**In progress, not finished yet:** LunchLever (an AI workflow for sales enquiries, with a person who approves) and OpsLens (an assistant that investigates invented IT incidents with read-only MCP tools).
+
+🤝 **Built with AI, and open about it.** I set the goals and the rules for these projects. For the first four, the AI assistant Claude wrote the code and the first version of the documents, and ChatGPT made the first demo of the invoice desk. In the MLOps lab, Claude Code helped with the prompt and drift parts. Each repository says who did what, and where my own review is still open.
+
+#### ☁️ Featured Cloud Projects
 
 | Project | Stack | What it solves |
 |---|---|---|
@@ -182,7 +199,6 @@ Kubernetes tasks in a network automation lab (AI/MLOps epic), Python test automa
 |---|---|---|
 | 🏗️ [**enterprise-helpdesk-ad-lab**](https://github.com/rubak714/enterprise-helpdesk-ad-lab) | AD DS · osTicket · Linux · Prometheus · Ansible | Simulated company IT environment covering identity, helpdesk, servers, monitoring, automation and security as one integrated system |
 | 🗄️ [**azure-data-platform-terraform**](https://github.com/rubak714/azure-data-platform-terraform) | Terraform · Azure (ADLS Gen2, Key Vault) · GitHub Actions | Azure data platform as reusable Terraform modules, deployed through a CI/CD pipeline |
-| 🧪 [**azure-mlops-llmops-platform**](https://github.com/rubak714/azure-mlops-llmops-platform) | Python · MLflow · scikit-learn · GitHub Actions | ML pipeline with experiment tracking, a model registration threshold, prompt versioning for a summarisation task, and CI with pytest and flake8 |
 | 🤖 [**fairness-audit-ai**](https://github.com/rubak714/fairness-audit-ai) | Python · scikit-learn · LLM evaluation | Fairness metrics (statistical parity, disparate impact, equal opportunity) and a counterfactual probe that checks whether a language model's answer changes when gendered terms are swapped |
 | ⚙️ [**DevOps-Projects-K8s-Terraform-Helm-GCP-CI-CD**](https://github.com/rubak714/DevOps-Projects-K8s-Terraform-Helm-GCP-CI-CD) | K8s · Terraform · Helm · GCP · Actions | 128 commits of working infrastructure code across GitHub Actions pipelines, Kubernetes with Helm, Terraform GCP provisioning |
 | 🎓 [**Master-s-Projects-at-German-University**](https://github.com/rubak714/Master-s-Projects-at-German-University) | Python · TensorFlow · Networking | Applied IT, cloud, networking and multi-tier systems from M.Sc. at TH Köln |
@@ -276,6 +292,9 @@ Kubernetes tasks in a network automation lab (AI/MLOps epic), Python test automa
 
 ### ⚡ Recent Activity
 
+- 🔁 Published **[handofflens](https://github.com/rubak714/handofflens)** - where work waits between teams, with a weekly brief `2026-12`
+- 🎣 Published **[spam-detector-api](https://github.com/rubak714/spam-detector-api)** - scam messages, with the words behind each verdict `2026-12`
+- 🔎 Published **[ask-your-pdfs](https://github.com/rubak714/ask-your-pdfs)** - answers from your own PDFs, with the sentence marked `2026-12`
 - 🏅 Earned **[Microsoft Certified: Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/9A3AB87CB930C9A4?sharingId=540EF4559245D902)** `2026-08`
 - 🏅 Earned **[HashiCorp Certified: Terraform Associate (004)](https://www.credly.com/badges/4cbcf82b-53d2-4b27-b8a3-acea9ab9c0d6)** `2026-06`
 - ☁️ Updated **[azure-system-administration](https://github.com/rubak714/azure-system-administration)** - seven hands-on Azure administration labs `2026-07-16`
