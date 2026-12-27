@@ -126,7 +126,8 @@ From my thesis, my research internship and courses.
 ![MLflow](assets/skills/mlflow.svg)
 ![OpenCV](assets/skills/opencv.svg)
 
-**3. Data and software**
+**3. Data and software** \
+The web tools (FastAPI, Flask, Streamlit) I used together with an AI assistant.
 
 ![SQL](assets/skills/sql.svg)
 ![FastAPI](assets/skills/fastapi.svg)
@@ -139,7 +140,6 @@ From my thesis, my research internship and courses.
 ![SQL Server](assets/skills/sql-server.svg)
 ![MongoDB](assets/skills/mongodb.svg)
 ![Power BI](assets/skills/power-bi.svg)
-![Go](assets/skills/go.svg)
 
 **4. Cloud and automation** \
 Certified in Azure and Terraform.

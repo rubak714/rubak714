@@ -19,7 +19,7 @@ SKILLS = {
     ML: ["Python", "scikit-learn", "TensorFlow", "PyTorch", "Autoencoders", "GAIN and VAE", "Pandas", "NumPy",
          "MLflow", "OpenCV"],
     DATA: ["SQL", "FastAPI", "Flask", "Streamlit", "pytest", "PostgreSQL", "SQLite", "MySQL", "SQL Server",
-           "MongoDB", "Power BI", "Go"],
+           "MongoDB", "Power BI"],
     CLOUD: ["Azure", "Terraform", "Docker", "GitHub Actions", "Kubernetes", "Helm", "AWS", "Google Cloud", "Bicep",
             "Ansible", "Grafana", "Prometheus", "Jenkins", "GitLab CI"],
 }
