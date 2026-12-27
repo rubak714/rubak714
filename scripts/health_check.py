@@ -6,11 +6,25 @@ Writes docs/health_report.json so the workflow can upload it as an artifact.
 import json, os, sys, datetime, urllib.request, urllib.error
 
 CHECKS = [
-    {"name": "GitHub Profile",      "url": "https://github.com/rubak714"},
-    {"name": "Azure IaC Foundation","url": "https://github.com/rubak714/azure-iac-foundation"},
-    {"name": "Enterprise AD Lab",   "url": "https://github.com/rubak714/enterprise-helpdesk-ad-lab"},
-    {"name": "DevOps Platform",     "url": "https://github.com/rubak714/devops-production-platform"},
-    {"name": "TryHackMe Profile",   "url": "https://tryhackme.com/p/Birdybird00"},
+    {"name": "GitHub Profile", "url": "https://github.com/rubak714"},
+    {"name": "Website", "url": "https://rubak714.github.io/"},
+] + [
+    {"name": repo, "url": f"https://github.com/rubak714/{repo}"}
+    for repo in (
+        "ask-your-pdfs",
+        "opslens-mcp-incident-copilot",
+        "wardmatch",
+        "lunchlever",
+        "recallroute",
+        "aislerank",
+        "spam-detector-api",
+        "azure-mlops-llmops-platform",
+        "fairness-audit-ai",
+        "handofflens",
+        "invoice-review-desk",
+        "ephemeral-environments-on-aws",
+        "azure-system-administration",
+    )
 ]
 TIMEOUT = 12
 
