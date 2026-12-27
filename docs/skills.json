@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "meta": {
     "version": "2.1.0",
-    "last_updated": "2026-10-08",
+    "last_updated": "2026-12-27",
     "author": "Rubaiya",
     "github": "https://github.com/rubak714",
     "linkedin": "https://www.linkedin.com/in/rubkp110",
@@ -18,106 +18,21 @@
       "German (B1)",
       "Bengali (native)"
     ],
-    "profile": "IT operations and AI at one desk: CloudOps, MLOps, LLMOps, systems, networks and support"
+    "profile": "Graduate AI and machine learning engineer with a cloud background"
   },
-  "roles_i_can_fill": [
+  "target_roles": [
     {
-      "title": "IT Support Specialist",
-      "level": [
-        "L1",
-        "L2",
-        "L3"
+      "title": "Junior AI Engineer / AI Engineering Intern",
+      "skills": [
+        "Answering questions from documents with sources (RAG)",
+        "AI agents with read-only tools (MCP)",
+        "Prompt versioning for language model tasks",
+        "Testing language models on questions with known answers"
       ],
-      "skills": [
-        "Helpdesk & ticketing (Jira, Confluence, Freshdesk)",
-        "User onboarding & offboarding",
-        "Hardware & software troubleshooting",
-        "Remote desktop support (RDP, TeamViewer)",
-        "Printer, VPN & peripheral setup",
-        "ITIL-aware incident & change management",
-        "Asset management & documentation"
-      ]
+      "note": "Used in projects built together with an AI assistant"
     },
     {
-      "title": "On-Premise Systems Administrator",
-      "skills": [
-        "Linux server administration (Ubuntu, RHEL, Debian)",
-        "Windows Server 2016 / 2019 / 2022",
-        "Group Policy Objects (GPO) design & enforcement",
-        "Patch management & update cycles",
-        "Backup & disaster recovery (Veeam, rsync)",
-        "Cron, systemd, task scheduling",
-        "Hyper-V & VMware virtualisation",
-        "Bash & PowerShell scripting for automation"
-      ]
-    },
-    {
-      "title": "Network Administrator",
-      "skills": [
-        "TCP/IP, DNS, DHCP, subnetting, VLANs",
-        "VPN configuration (OpenVPN, IPSec, WireGuard)",
-        "Firewall rules (pfSense, Windows Firewall, NSG)",
-        "Cisco IOS basics (routing, switching, ACLs)",
-        "BGP / OSPF fundamentals",
-        "Network monitoring (Zabbix, PRTG, Prometheus)",
-        "Wireless network administration",
-        "Packet analysis (Wireshark)"
-      ]
-    },
-    {
-      "title": "SOC Analyst",
-      "skills": [
-        "SIEM: Splunk, Elastic SIEM, Microsoft Sentinel",
-        "Log analysis & correlation",
-        "Alert triage & incident response",
-        "Threat detection & hunt basics",
-        "Vulnerability management (Nessus, OpenVAS)",
-        "IAM auditing & access reviews",
-        "Endpoint security monitoring (Defender, Datadog)",
-        "Security documentation & reporting"
-      ]
-    },
-    {
-      "title": "Microsoft 365 Administrator",
-      "skills": [
-        "Exchange Online — mailboxes, routing, shared mailboxes, DLs",
-        "Microsoft Teams — governance, channels, policies, guest access",
-        "SharePoint Online & OneDrive administration",
-        "Licence assignment & cost optimisation",
-        "Conditional Access & MFA policies",
-        "Microsoft Intune (MDM/MAM)",
-        "Defender for Endpoint & Microsoft Purview basics",
-        "Compliance & retention policies"
-      ]
-    },
-    {
-      "title": "Active Directory Administrator",
-      "skills": [
-        "AD DS design, OU structure & delegation",
-        "Group Policy (GPO) creation and troubleshooting",
-        "Domain Controller management & replication",
-        "RBAC — role assignment, least privilege",
-        "Azure AD Connect (hybrid identity sync)",
-        "LDAP & Kerberos fundamentals",
-        "Password policies, fine-grained password policies",
-        "AD auditing & health monitoring"
-      ]
-    },
-    {
-      "title": "Azure / Cloud Administrator",
-      "skills": [
-        "Azure AD / Entra ID — SSO, MFA, PIM, Conditional Access",
-        "Azure Virtual Machines, scale sets & availability zones",
-        "Azure Networking — VNet, NSG, Load Balancer, DNS zones",
-        "Azure Kubernetes Service (AKS) & container workloads",
-        "Azure Monitor, Log Analytics & Alerts",
-        "IaC with Terraform & Ansible",
-        "AWS (EC2, S3, IAM, VPC, CloudWatch)",
-        "GCP (Compute Engine, GKE, Cloud IAM)"
-      ]
-    },
-    {
-      "title": "Machine Learning Research and Evaluation",
+      "title": "Junior Machine Learning Engineer / ML Research Intern",
       "skills": [
         "Benchmarking of imputation methods (Mean, KNN, MICE-Ridge, AE, DAE, VAE, GAIN)",
         "Experimental design and survey-disjoint cross-validation",
@@ -128,13 +43,24 @@
       ]
     },
     {
-      "title": "MLOps and AI in Daily Operations",
+      "title": "Junior MLOps Engineer",
       "skills": [
         "MLflow experiment tracking and model registration",
-        "Prompt versioning for language model tasks",
         "Fairness metrics and counterfactual probes for language models",
-        "CI for ML code with pytest, flake8 and GitHub Actions",
-        "AI agents and the Model Context Protocol (MCP) in daily work"
+        "CI for ML code with pytest, flake8 and GitHub Actions"
+      ]
+    },
+    {
+      "title": "Junior Cloud and AI Engineer",
+      "skills": [
+        "Azure AD / Entra ID — SSO, MFA, PIM, Conditional Access",
+        "Azure Virtual Machines, scale sets & availability zones",
+        "Azure Networking — VNet, NSG, Load Balancer, DNS zones",
+        "Azure Kubernetes Service (AKS) & container workloads",
+        "Azure Monitor, Log Analytics & Alerts",
+        "IaC with Terraform & Ansible",
+        "AWS (EC2, S3, IAM, VPC, CloudWatch)",
+        "GCP (Compute Engine, GKE, Cloud IAM)"
       ]
     }
   ],
@@ -315,5 +241,84 @@
       "doi": "https://doi.org/10.57684/COS-1240"
     }
   ],
-  "certifications_repo": "https://github.com/rubak714/All-Certifications"
+  "certifications_repo": "https://github.com/rubak714/All-Certifications",
+  "earlier_foundation": [
+    {
+      "title": "IT support",
+      "skills": [
+        "Helpdesk & ticketing (Jira, Confluence, Freshdesk)",
+        "User onboarding & offboarding",
+        "Hardware & software troubleshooting",
+        "Remote desktop support (RDP, TeamViewer)",
+        "Printer, VPN & peripheral setup",
+        "ITIL-aware incident & change management",
+        "Asset management & documentation"
+      ]
+    },
+    {
+      "title": "Systems",
+      "skills": [
+        "Linux server administration (Ubuntu, RHEL, Debian)",
+        "Windows Server 2016 / 2019 / 2022",
+        "Group Policy Objects (GPO) design & enforcement",
+        "Patch management & update cycles",
+        "Backup & disaster recovery (Veeam, rsync)",
+        "Cron, systemd, task scheduling",
+        "Hyper-V & VMware virtualisation",
+        "Bash & PowerShell scripting for automation"
+      ]
+    },
+    {
+      "title": "Networks",
+      "skills": [
+        "TCP/IP, DNS, DHCP, subnetting, VLANs",
+        "VPN configuration (OpenVPN, IPSec, WireGuard)",
+        "Firewall rules (pfSense, Windows Firewall, NSG)",
+        "Cisco IOS basics (routing, switching, ACLs)",
+        "BGP / OSPF fundamentals",
+        "Network monitoring (Zabbix, PRTG, Prometheus)",
+        "Wireless network administration",
+        "Packet analysis (Wireshark)"
+      ]
+    },
+    {
+      "title": "Security monitoring",
+      "skills": [
+        "SIEM: Splunk, Elastic SIEM, Microsoft Sentinel",
+        "Log analysis & correlation",
+        "Alert triage & incident response",
+        "Threat detection & hunt basics",
+        "Vulnerability management (Nessus, OpenVAS)",
+        "IAM auditing & access reviews",
+        "Endpoint security monitoring (Defender, Datadog)",
+        "Security documentation & reporting"
+      ]
+    },
+    {
+      "title": "Microsoft 365",
+      "skills": [
+        "Exchange Online — mailboxes, routing, shared mailboxes, DLs",
+        "Microsoft Teams — governance, channels, policies, guest access",
+        "SharePoint Online & OneDrive administration",
+        "Licence assignment & cost optimisation",
+        "Conditional Access & MFA policies",
+        "Microsoft Intune (MDM/MAM)",
+        "Defender for Endpoint & Microsoft Purview basics",
+        "Compliance & retention policies"
+      ]
+    },
+    {
+      "title": "Active Directory",
+      "skills": [
+        "AD DS design, OU structure & delegation",
+        "Group Policy (GPO) creation and troubleshooting",
+        "Domain Controller management & replication",
+        "RBAC — role assignment, least privilege",
+        "Azure AD Connect (hybrid identity sync)",
+        "LDAP & Kerberos fundamentals",
+        "Password policies, fine-grained password policies",
+        "AD auditing & health monitoring"
+      ]
+    }
+  ]
 }
