@@ -1,310 +1,243 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1600&color=7AB8E8&center=true&vCenter=true&width=720&lines=Graduate+AI+%26+Automation+Engineer;Administration+%C2%B7+Support+%C2%B7+Data+%C2%B7+Research;CloudOps+%C2%B7+MLOps+%C2%B7+LLMOps+%7C+IT+Operations+%2B+AI;M.Sc.+Communication+Systems+%26+Networks+%7C+TH+Koeln;AZ-104+%C2%B7+AZ-900+%C2%B7+Terraform+Associate+certified;Steady+systems.+Clear+data.+Tested+models.)](https://git.io/typing-svg)
+<div align="center">
 
-![terminal](assets/terminal.svg)
+# Rubaiya Kabir Pranti
 
----
+**Graduate AI and Machine Learning Engineer · Bonn, Germany**
 
-### 👤 About
+![Terminal: junior AI and machine learning roles in Germany, M.Sc. from TH Köln with 1.7, machine learning thesis with 1.5, two peer-reviewed papers, skills in the order AI, machine learning, data, cloud](assets/terminal.svg)
 
-**Graduate AI & Automation Engineer. I turn machine learning foundations into tested, explainable AI workflows.**
+[![Website](assets/badges/website.svg)](https://rubak714.github.io/)
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/rubkp110/)
+[![Google Scholar](assets/badges/scholar.svg)](https://scholar.google.com/citations?user=dtcxCoIAAAAJ)
+[![Credly](assets/badges/credly.svg)](https://www.credly.com/users/rubaiya110/badges)
 
-I also keep systems running, make data usable, and put machine learning to the test.
+</div>
 
-Administration, support, data analysis and research usually sit in four different teams. I have hands-on practice in all four, and I treat them as one job: find out what is really happening, fix it, and write it down.
+## 👋 Hi, I am Rubaiya
 
-- At **Detecon International (Deutsche Telekom)** I worked in a Kubernetes network automation lab, on Python test automation, and with Terraform across three clouds.
-- At the **CECAD Research Center (University of Cologne)** I annotated microscopy image data, helped build the interface of an AI image-analysis tool and became second author of the journal article that followed.
-- In my **M.Sc. thesis at TH Köln** (grade 1.5, final grade 1.7, DAAD STIBET scholarship) I prepared and analysed Demographic and Health Surveys data and compared seven statistical and deep learning methods for missing values.
-- In my **own labs** I administer Active Directory, Windows Server, Linux and Azure, run a helpdesk with tickets, and build pipelines for data and models.
+I build small AI tools, test them, and say openly what they can and cannot do.
 
-That puts me at the intersection of **CloudOps, MLOps and LLMOps**, with data as the thread that runs through all three:
+- 🎓 **Machine learning thesis at TH Köln.** I compared seven ways to repair data with missing values. Grade 1.5.
+- 📄 **Two peer-reviewed papers.** One of them is about an AI tool that finds tiny parts of cells in microscope pictures.
+- ☁️ **Certified in cloud.** Azure Administrator (AZ-104) and Terraform Associate. Many AI tools run there.
 
-- **Administration:** Azure (AZ-104 certified), Active Directory and Entra ID, identity and access, networks, monitoring and backup, infrastructure as code with Terraform.
-- **Support:** helpdesk and ticketing workflows, troubleshooting on Windows and Linux, user onboarding, documentation that the next person can follow.
-- **Data:** cleaning, preparing and analysing data with Python (Pandas, NumPy) and SQL, handling missing values, error metrics, reproducible pipelines.
-- **Research and AI:** benchmarking and evaluating models, MLflow, prompt versioning, AI agents and the Model Context Protocol (MCP) in my daily work.
+## 🎯 The job I am looking for
 
-#### 💡 Why me
+A first job or an internship in Germany. These titles fit me best:
 
-A failed login, a table full of gaps and a model that scores worse than expected are the same kind of problem. Each one asks what changed, what is missing, and how to prove it. I have practised answering that question on servers, in tickets, in datasets and in experiments.
+1. **AI:** Junior AI Engineer, AI Engineering Intern
+2. **Machine learning:** Junior Machine Learning Engineer, Applied Science or ML Research Intern
+3. **Cloud and AI:** Junior Cloud and AI Engineer, Junior MLOps Engineer
+4. **Software:** Software Engineering Intern, best in a team that works with AI
 
-The mix is useful in each of these fields. In administration and support, I read logs and tickets as data and look for the pattern behind the fault that keeps coming back. In data analysis, I know where the numbers come from and how the systems behind them can distort them. In research, I can build and maintain the infrastructure my own experiments need.
+📍 Bonn, and I can move within Germany · 🇬🇧 English C1 · 🇩🇪 German B1, learning for B2
 
-A team that brings me in gets one person who keeps the systems steady, helps the people who use them, turns their data into answers, and brings AI in with care.
+## 🧒 How I explain my work to a 10-year-old
 
-| Area | What I do | Evidence |
-|---|---|---|
-| ☁️ **Cloud administration (CloudOps)** | Azure administration, identity and access, networking, monitoring and backup, infrastructure as code | AZ-104, AZ-900, Terraform Associate, [azure-system-administration](https://github.com/rubak714/azure-system-administration), [ephemeral-environments-on-aws](https://github.com/rubak714/ephemeral-environments-on-aws) |
-| 🖥️ **IT administration and support** | Active Directory, Microsoft 365, Windows Server and Linux, helpdesk and ticketing | [enterprise-helpdesk-ad-lab](https://github.com/rubak714/enterprise-helpdesk-ad-lab) |
-| 🌐 **Networks** | Routing, switching, VLANs, network automation | M.Sc. Communication Systems and Networks, five Cisco Networking Academy courses, Detecon network automation lab |
-| 📊 **Data analysis** | Data cleaning and preparation, missing-data handling, statistical evaluation, data platforms | M.Sc. thesis on Demographic and Health Surveys data, IBM Data Analysis with Python, [azure-data-platform-terraform](https://github.com/rubak714/azure-data-platform-terraform) |
-| 🔎 **Applied AI and automation** | Answers with checked sources, explainable models, workflows that leave the decision to a person | [ask-your-pdfs](https://github.com/rubak714/ask-your-pdfs), [handofflens](https://github.com/rubak714/handofflens), [spam-detector-api](https://github.com/rubak714/spam-detector-api), [invoice-review-desk](https://github.com/rubak714/invoice-review-desk) |
-| 🧪 **MLOps and LLMOps** | Experiment tracking, model registration, prompt versioning, CI for ML code, AI agents and MCP | [azure-mlops-llmops-platform](https://github.com/rubak714/azure-mlops-llmops-platform), [fairness-audit-ai](https://github.com/rubak714/fairness-audit-ai) |
-| 🤖 **Machine learning research** | Benchmarking and evaluation of ML methods, generative models | M.Sc. thesis (grade 1.5), 2 peer-reviewed publications |
+> **What do you do?** \
+> I teach computers with examples. You learned what a dog is by seeing many dogs. A computer can learn like that too.
+>
+> **Is the computer always right?** \
+> No! So I give it a test, like at school. Then I look at its mistakes.
+>
+> **And if it does not know the answer?** \
+> Then it should say "I don't know". That is much better than making something up.
+>
+> **What did you do at university?** \
+> Think of a puzzle with missing pieces. I tried seven ways to guess the missing pieces, and checked which guesses came closest.
 
-| | |
-|---|---|
-| 📍 **Location** | Bonn, Germany |
-| 🇩🇪 **German** | B1, actively working towards B2 |
-| 🇬🇧 **English** | C1 |
-| 🔄 **Relocation** | Possible within Germany |
+## 🤖 AI projects
+
+Tools that read, answer or look for a reason. A person always has the last word.
+
+<table>
+<tr><th width="210" align="left">Project</th><th width="330" align="left">What it does, in simple words</th><th width="310" align="left">What came out</th></tr>
+<tr><td valign="top">🔎 <a href="https://github.com/rubak714/ask-your-pdfs"><b>Ask Your PDFs</b></a></td><td valign="top">You ask a question about your own files. It answers and shows you the exact sentence.</td><td valign="top">26 of 30 test questions answered correctly. It said no to all 8 questions without an answer in the file.</td></tr>
+<tr><td valign="top">🚨 <a href="https://github.com/rubak714/opslens-mcp-incident-copilot"><b>OpsLens</b></a></td><td valign="top">A computer service breaks. A small AI looks for the reason, but it may only look and never touch.</td><td valign="top">Right cause in 17 of 20 invented cases. Simple rules got 13. Too few cases to be sure.</td></tr>
+<tr><td valign="top">🏥 <a href="https://github.com/rubak714/wardmatch"><b>WardMatch</b></a></td><td valign="top">A nurse writes a messy order. It finds the right product, or it asks a question.</td><td valign="top">Rules alone: 66 of 73 right, 1 wrong. With AI: 70 right, 3 wrong.</td></tr>
+<tr><td valign="top">🍱 <a href="https://github.com/rubak714/lunchlever"><b>LunchLever</b></a></td><td valign="top">A company asks for lunch offers. It drafts a reply, and a person decides.</td><td valign="top">Team size read correctly in 20 of 24 invented messages.</td></tr>
+<tr><td valign="top">🧠 <a href="https://github.com/rubak714/recallroute"><b>RecallRoute</b></a></td><td valign="top">It turns your notes into learning cards. A small AI starts, and a bigger one helps if needed.</td><td valign="top">28 of 32 answers right. The big AI alone got 32, so the idea did not pay off here.</td></tr>
+</table>
+
+## 🧪 Machine learning projects
+
+Computers that learn from examples, and tests that show if they really learned.
+
+<table>
+<tr><th width="210" align="left">Project</th><th width="330" align="left">What it does, in simple words</th><th width="310" align="left">What came out</th></tr>
+<tr><td valign="top">📦 <a href="https://github.com/rubak714/aislerank"><b>AisleRank</b></a><br><i>still being built</i></td><td valign="top">You search in a shop. Which product should come first?</td><td valign="top">AI search scored 0.713, simple word search 0.706. That can be luck, and I say so.</td></tr>
+<tr><td valign="top">🎣 <a href="https://github.com/rubak714/spam-detector-api"><b>Spam Detector</b></a></td><td valign="top">Is this text message a trick? It also shows the words that gave it away.</td><td valign="top">Finds 90% of 2,859 reported scams. Wrongly flags 6 of 901 real personal messages.</td></tr>
+<tr><td valign="top">🧪 <a href="https://github.com/rubak714/azure-mlops-llmops-platform"><b>MLOps and LLMOps Lab</b></a></td><td valign="top">A gate for AI models. Only a model that passes its test may go on.</td><td valign="top">The usual score picked the worst of four prompts. Four scores together did better.</td></tr>
+<tr><td valign="top">⚖️ <a href="https://github.com/rubak714/fairness-audit-ai"><b>Fairness Audit</b></a></td><td valign="top">Does the computer treat everybody the same? This checks it.</td><td valign="top">Three fairness numbers, before and after a repair, on made-up loan data.</td></tr>
+</table>
+
+## ☁️ Data, automation and cloud projects
+
+The things around AI: clean data, clear rules, and a place to run it all.
+
+<table>
+<tr><th width="210" align="left">Project</th><th width="330" align="left">What it does, in simple words</th><th width="310" align="left">What came out</th></tr>
+<tr><td valign="top">🔁 <a href="https://github.com/rubak714/handofflens"><b>HandoffLens</b></a></td><td valign="top">Work gets passed from team to team. Where does it get stuck?</td><td valign="top">5% of the handoffs hold 65% of all the waiting, in 24,644 real IT cases.</td></tr>
+<tr><td valign="top">🧾 <a href="https://github.com/rubak714/invoice-review-desk"><b>Invoice Review Desk</b></a></td><td valign="top">The bill says 1,275 euros, the order says 1,250. It finds this, and a person decides. <a href="https://rubak714.github.io/invoice-review-desk/">Try it</a>.</td><td valign="top">It spots six kinds of mistakes. Clear rules, no AI.</td></tr>
+<tr><td valign="top">🏗️ <a href="https://github.com/rubak714/ephemeral-environments-on-aws"><b>AWS Test Environments</b></a></td><td valign="top">Every code change gets its own small test world. Afterwards it is thrown away.</td><td valign="top">No stored AWS passwords. Everything is built and removed by Terraform.</td></tr>
+<tr><td valign="top">☁️ <a href="https://github.com/rubak714/azure-system-administration"><b>Azure Labs</b></a></td><td valign="top">Seven exercises for running things in the Microsoft cloud.</td><td valign="top">One lab for each AZ-104 exam topic. In each one, I break something and fix it.</td></tr>
+</table>
 
----
+More: [Azure data platform](https://github.com/rubak714/azure-data-platform-terraform) · [Kubernetes, Helm and Google Cloud](https://github.com/rubak714/DevOps-Projects-K8s-Terraform-Helm-GCP-CI-CD) · [IT helpdesk lab](https://github.com/rubak714/enterprise-helpdesk-ad-lab) · [projects from my Master's](https://github.com/rubak714/Master-s-Projects-at-German-University)
 
-### 🔗 Connect
+> 🤝 **Built with AI, and honest about it.** For Ask Your PDFs, OpsLens, WardMatch, LunchLever, RecallRoute, AisleRank, Spam Detector, HandoffLens and Invoice Review Desk, I set the goals and the rules, and the AI assistant Claude wrote most of the code. ChatGPT made the first demo of the invoice desk. In the MLOps lab, Claude helped with the prompt and drift parts. Each of these projects says who did what, and which parts I still have to write or review myself.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rubkp110-%230077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rubkp110/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Birdybird00-%23212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Birdybird00)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=dtcxCoIAAAAJ)
-[![Credly](https://img.shields.io/badge/Credly-Verified_Badges-%23FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/rubaiya110/badges)
-[![AZ-104](https://img.shields.io/badge/Microsoft-AZ--104_Certified-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/9A3AB87CB930C9A4?sharingId=540EF4559245D902)
-[![Terraform](https://img.shields.io/badge/HashiCorp-Terraform_Associate-5835CC?style=flat-square&logo=terraform&logoColor=white)](https://www.credly.com/badges/4cbcf82b-53d2-4b27-b8a3-acea9ab9c0d6)
-[![GitHub](https://img.shields.io/badge/GitHub-rubak714-%23181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rubak714)
-
----
-
-### 🧱 Infrastructure, Cloud, Data and Machine Learning Skills
-
-![stack layers](assets/stack.svg)
-
----
-
-### 📊 My Current Status
-
-[![Profile](https://img.shields.io/badge/Profile-Administration%20%C2%B7%20Support%20%C2%B7%20Data%20%C2%B7%20ML%20Research-1a7a3a?style=flat-square&logoColor=white)](https://www.linkedin.com/in/rubkp110/)
-[![Location](https://img.shields.io/badge/Location-Bonn%2C%20Germany-1a3a5a?style=flat-square)](https://www.linkedin.com/in/rubkp110/)
-[![AZ-104](https://img.shields.io/badge/AZ--104-Certified%20Aug%202026-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/9A3AB87CB930C9A4?sharingId=540EF4559245D902)
-[![Terraform](https://img.shields.io/badge/Terraform%20Associate-Certified%20Jun%202026-5835CC?style=flat-square&logo=terraform&logoColor=white)](https://www.credly.com/badges/4cbcf82b-53d2-4b27-b8a3-acea9ab9c0d6)
-[![AZ-900](https://img.shields.io/badge/AZ--900-Certified%20May%202026-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/D7BB95205F89A886?sharingId=540EF4559245D902)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Active-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Birdybird00)
-
-Building hands-on projects continuously. Each repo has a troubleshooting document because nothing works the first time, and writing it down is part of the learning.
-
----
-
-### 🏅 Certifications and Achievements
-
-#### 📜 Certifications
-
-**☁️ Cloud and Infrastructure as Code** (industry certification exams)
-
-| Certification | Issuer | Earned | Verify |
-|---|---|---|---|
-| ✅ Microsoft Certified: Azure Administrator Associate (AZ-104) | Microsoft | Aug 2026 | [View credential](https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/9A3AB87CB930C9A4?sharingId=540EF4559245D902) |
-| ✅ HashiCorp Certified: Terraform Associate (004) | HashiCorp | Jun 2026 | [View badge](https://www.credly.com/badges/4cbcf82b-53d2-4b27-b8a3-acea9ab9c0d6) |
-| ✅ Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | May 13, 2026 | [View credential](https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/D7BB95205F89A886?sharingId=540EF4559245D902) |
-
-**🌐 Networking and Security** (Cisco Networking Academy at TH Köln, instructor-led courses with course completion certificates)
-
-| Course | Covers | Completed |
-|---|---|---|
-| 📘 CCNAv7: Enterprise Networking, Security, and Automation | OSPF, ACLs, NAT, WAN, QoS, network automation | Jul 2022 |
-| 📘 CCNAv7: Switching, Routing, and Wireless Essentials | VLANs, inter-VLAN routing, STP, EtherChannel, WLAN, static routing | May 2022 |
-| 📘 CCNAv7: Introduction to Networks | IPv4 and IPv6 addressing, Ethernet, routers and switches, small network security | Jan 2021 |
-| 📘 DevNet Associate | Python, REST APIs, Linux, application deployment and network automation | Mar 2023 |
-| 📘 Cybersecurity Essentials | Confidentiality, integrity, availability, threats and countermeasures | Nov 2020 |
-
-The three CCNAv7 courses together are the full CCNA curriculum.
-
-**🟧 AWS Partner Training** (one-day classroom trainings during the Detecon internship)
-
-| Training | Completed |
-|---|---|
-| 📗 AWS Partner: Machine Learning on AWS (Technical) | Mar 2023 |
-| 📗 AWS Partner: AWS Cloud Practitioner Essentials | Oct 2022 |
-| 📗 AWS Partner: Containers on AWS (Technical) | Sep 2022 |
-
-**🐍 Programming, Data, Machine Learning and DevOps** (online courses with completion certificates)
-
-| Course | Provider | Completed | Verify |
-|---|---|---|---|
-| 📙 GCP DevOps Project | KodeKloud | Feb 2024 | |
-| 📙 Image Noise Reduction with Auto-encoders using TensorFlow (guided project) | Coursera Project Network | Mar 2023 | [Verify](https://coursera.org/verify/M8GAUK66X27B) |
-| 📙 Python Entry-Level Programmer (PCEP-30-02) preparation course | KodeKloud | Mar 2023 | |
-| 📙 Object-Oriented Programming in Python | DataCamp | Oct 2022 | |
-| 📙 Data Analysis with Python | IBM via Coursera | Jan 2022 | [Verify](https://coursera.org/verify/24NW2WXU6SFZ) |
-| 📙 Building Deep Learning Applications with Keras 2.0 | LinkedIn Learning | Jan 2022 | |
-| 📙 Fake News Detection with Machine Learning (guided project) | Coursera Project Network | Jan 2022 | [Verify](https://coursera.org/verify/KJ73N5LYCVQS) |
-| 📙 Breast Cancer Prediction Using Machine Learning (guided project) | Coursera Project Network | Jan 2022 | [Verify](https://coursera.org/verify/PCTGUYQJGXQT) |
-| 📙 Full Stack Web Development | Shikhbe Shobai | Oct 2020 | |
-| 📙 Programming for Everybody (Getting Started with Python) | University of Michigan via Coursera | Aug 2020 | |
-
-Certificate files are collected in [All-Certifications](https://github.com/rubak714/All-Certifications).
-
-#### 🎓 Academic Record
-
-| Item | Where | Detail |
-|---|---|---|
-| 🎯 Final grade 1.7, thesis 1.5 | TH Köln | M.Sc. Communication Systems and Networks |
-| 📄 Journal article (2025), second author | Biomedical Signal Processing and Control (Elsevier) | MitoSkel: AI tool for segmentation of mitochondria from light microscopy images. [View paper](https://doi.org/10.1016/j.bspc.2025.107762) |
-| 📄 Workshop paper (2024), first author | VIMS Workshop Proceedings, TH Köln | Comparison of Missing Data Imputation Techniques using Autoencoders. [View paper](https://doi.org/10.57684/COS-1240) |
-| 🏆 DAAD STIBET graduation scholarship | TH Köln | Awarded by a selection committee, 2024 |
-| 🥇 Dean's List 2016 | MIST, Bangladesh | B.Sc. Electrical, Electronic and Communication Engineering |
-| 🏅 Talentpool Scholarships | Multiple | Awarded across school and college studies |
-| 👩‍💻 IEEE Women in Engineering | IEEE | Member in good standing, 2019 certificate of membership |
-
-#### 🎮 GitHub Badges
-
-[![Pull Shark](https://img.shields.io/badge/Pull%20Shark-PRs%20merged%20by%20others-1a4a7a?style=flat-square&logo=github&logoColor=white)](https://github.com/rubak714)
-[![Quickdraw](https://img.shields.io/badge/Quickdraw-Closed%20within%205%20min-1a5a3a?style=flat-square&logo=github&logoColor=white)](https://github.com/rubak714)
-[![YOLO](https://img.shields.io/badge/YOLO-Merged%20without%20review-5a1a5a?style=flat-square&logo=github&logoColor=white)](https://github.com/rubak714)
-[![Pair Extraordinaire](https://img.shields.io/badge/Pair%20Extraordinaire-Co--authored%20commits-5a3a1a?style=flat-square&logo=github&logoColor=white)](https://github.com/rubak714)
-
----
-
-### 💼 Experience and Research
-
-#### 🎓 TH Köln - Master's Thesis Research (2024 - 2025)
-
-Benchmarked seven imputation methods on Demographic and Health Surveys data, including the generative models GAIN and VAE, with survey-disjoint cross-validation to prevent data leakage. Thesis grade 1.5. An earlier research project on the same question became a first-author workshop paper. [View paper](https://doi.org/10.57684/COS-1240)
-
-#### 🔬 CECAD Research Center, University of Cologne - Research Intern
-
-Image annotation and a Python GUI for mitochondria segmentation from microscopy images. Second author of the resulting peer-reviewed article (Elsevier, 2025). [View paper](https://doi.org/10.1016/j.bspc.2025.107762)
-
-#### 🏢 Detecon International (Deutsche Telekom) - Internship
-
-Kubernetes tasks in a network automation lab (AI/MLOps epic), Python test automation, and Terraform on GCP, AWS and Azure, including a self-initiated Terraform task.
-
----
-
-### 📁 Projects and Repositories
-
-> Projects built end to end and documented, from IT administration and cloud infrastructure to data platforms and machine learning evaluation.
-
-#### 🤖 Featured AI Projects
-
-| Project | Stack | What it solves | Measured result | Main limit |
-|---|---|---|---|---|
-| 🔎 [**ask-your-pdfs**](https://github.com/rubak714/ask-your-pdfs) | Python · Ollama · Chroma · SQLite · FastAPI | Answers questions about your own PDF files on your own computer, and marks the sentence that proves the answer | 26 of 30 questions about a 1,125-page manual answered correctly, and all 8 unanswerable ones refused | Small test. An order hidden in a PDF can still change an answer |
-| 🔁 [**handofflens**](https://github.com/rubak714/handofflens) | Python · pandas · Streamlit | Finds cases that get stuck between two teams and writes a one-page weekly brief | In 24,644 real, anonymous IT cases, 5% of the handoffs hold 65% of all the waiting | Public data from 2016, never tried in a company |
-| 🎣 [**spam-detector-api**](https://github.com/rubak714/spam-detector-api) | Python · scikit-learn · FastAPI · Docker | Decides whether a text message is a scam, and shows which words led to the verdict | 90% of 2,859 reported modern scams caught, 6 of 901 real personal messages flagged by mistake | English only, and the modern bank and delivery notices are generated |
-| 🧾 [**invoice-review-desk**](https://github.com/rubak714/invoice-review-desk) | Python · Flask · SQLite | Compares invoices with purchase orders and leaves the decision to a person. Clear rules, no AI model. [Browser demo](https://rubak714.github.io/invoice-review-desk/) | Six kinds of mismatch explained, 140 automated tests | Invented invoices, no real users |
-| 🧪 [**azure-mlops-llmops-platform**](https://github.com/rubak714/azure-mlops-llmops-platform) | Python · MLflow · scikit-learn · GitHub Actions | Tracks training runs, versions prompts and checks for drift, with a threshold before anything is promoted | The usual text score ranked the worst of four prompts first, so four measures are combined | Small sample data, and an offline stand-in for the language model |
-
-**In progress, not finished yet:** LunchLever (an AI workflow for sales enquiries, with a person who approves) and OpsLens (an assistant that investigates invented IT incidents with read-only MCP tools).
-
-🤝 **Built with AI, and open about it.** I set the goals and the rules for these projects. For the first four, the AI assistant Claude wrote the code and the first version of the documents, and ChatGPT made the first demo of the invoice desk. In the MLOps lab, Claude Code helped with the prompt and drift parts. Each repository says who did what, and where my own review is still open.
-
-#### ☁️ Featured Cloud Projects
-
-| Project | Stack | What it solves |
-|---|---|---|
-| 🏗️ [**ephemeral-environments-on-aws**](https://github.com/rubak714/ephemeral-environments-on-aws) | AWS · Terraform · GitHub Actions (OIDC) · Lambda · API Gateway · DynamoDB | Every pull request gets its own isolated AWS environment. Terraform provisions it, an integration test runs against it, the live URL is posted as a PR comment, and everything is destroyed when the PR closes. No stored AWS credentials. |
-| ☁️ [**azure-system-administration**](https://github.com/rubak714/azure-system-administration) | Azure Portal · Entra ID · RBAC · VNets · VM Scale Sets · Monitor · Key Vault | Seven hands-on Azure administration labs: one per AZ-104 exam domain, a Key Vault lab and an end-to-end capstone. Each lab has a break-it-and-fix-it exercise and the matching Azure CLI commands. |
-
-#### 📂 More Projects
-
-| Project | Stack | What it solves |
-|---|---|---|
-| 🏗️ [**enterprise-helpdesk-ad-lab**](https://github.com/rubak714/enterprise-helpdesk-ad-lab) | AD DS · osTicket · Linux · Prometheus · Ansible | Simulated company IT environment covering identity, helpdesk, servers, monitoring, automation and security as one integrated system |
-| 🗄️ [**azure-data-platform-terraform**](https://github.com/rubak714/azure-data-platform-terraform) | Terraform · Azure (ADLS Gen2, Key Vault) · GitHub Actions | Azure data platform as reusable Terraform modules, deployed through a CI/CD pipeline |
-| 🤖 [**fairness-audit-ai**](https://github.com/rubak714/fairness-audit-ai) | Python · scikit-learn · LLM evaluation | Fairness metrics (statistical parity, disparate impact, equal opportunity) and a counterfactual probe that checks whether a language model's answer changes when gendered terms are swapped |
-| ⚙️ [**DevOps-Projects-K8s-Terraform-Helm-GCP-CI-CD**](https://github.com/rubak714/DevOps-Projects-K8s-Terraform-Helm-GCP-CI-CD) | K8s · Terraform · Helm · GCP · Actions | 128 commits of working infrastructure code across GitHub Actions pipelines, Kubernetes with Helm, Terraform GCP provisioning |
-| 🎓 [**Master-s-Projects-at-German-University**](https://github.com/rubak714/Master-s-Projects-at-German-University) | Python · TensorFlow · Networking | Applied IT, cloud, networking and multi-tier systems from M.Sc. at TH Köln |
-| 📄 [**All-Certifications**](https://github.com/rubak714/All-Certifications) | | Cloud, networking and IT certifications with proof |
-
----
-
-### 🛠️ Tech Stack
-
-**🔐 Identity, Directory and Microsoft**
-
-![Active Directory](https://img.shields.io/badge/Active_Directory-%230078D4.svg?style=flat-square&logo=microsoft&logoColor=white)
-![Azure AD](https://img.shields.io/badge/Azure_AD_Entra_ID-%230078D4.svg?style=flat-square&logo=microsoftazure&logoColor=white)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square&logo=microsoft-office&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-%230078D4.svg?style=flat-square&logo=windows&logoColor=white)
-![Intune](https://img.shields.io/badge/Intune-%230078D4.svg?style=flat-square&logo=microsoft&logoColor=white)
-
-**☁️ Cloud Platforms and IaC**
-
-![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=flat-square&logo=microsoftazure&logoColor=white)
-![AZ-104](https://img.shields.io/badge/AZ--104_Certified-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-%235835CC.svg?style=flat-square&logo=terraform&logoColor=white)
-![Bicep](https://img.shields.io/badge/Bicep-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-%231A1918.svg?style=flat-square&logo=ansible&logoColor=white)
-![Vagrant](https://img.shields.io/badge/Vagrant-%231563FF.svg?style=flat-square&logo=vagrant&logoColor=white)
-
-**🖥️ Systems and Networking**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?style=flat-square&logo=redhat&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?style=flat-square&logo=nginx&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-%23D42029.svg?style=flat-square&logo=apache&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-%23049fd9.svg?style=flat-square&logo=cisco&logoColor=black)
-
-**🤖 Machine Learning and AI (Research and Projects)**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-
-**🔒 Security and SOC**
-
-![Splunk](https://img.shields.io/badge/Splunk-%23000000.svg?style=flat-square&logo=splunk&logoColor=white)
-![Elastic](https://img.shields.io/badge/ElasticSearch-005571?style=flat-square&logo=elasticsearch)
-![Datadog](https://img.shields.io/badge/Datadog-%23632CA6.svg?style=flat-square&logo=datadog&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-black?style=flat-square&logo=sonarqube&logoColor=4E9BCD)
-
-**📈 Monitoring and Observability**
-
-![Grafana](https://img.shields.io/badge/Grafana-%23F46800.svg?style=flat-square&logo=grafana&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=Prometheus&logoColor=white)
-
-**📦 Containers and CI/CD**
-
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=flat-square&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-%230F1689.svg?style=flat-square&logo=helm&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-%232C5263.svg?style=flat-square&logo=jenkins&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-%23181717.svg?style=flat-square&logo=gitlab&logoColor=white)
-
-**💻 Scripting and Programming**
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![Bash](https://img.shields.io/badge/Bash-%23121011.svg?style=flat-square&logo=gnu-bash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat-square&logo=powershell&logoColor=white)
-![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=flat-square&logo=go&logoColor=white)
-
-**🗄️ Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)
-![MSSQL](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft%20sql%20server&logoColor=white)
-
-**🤝 Collaboration and Support Tools**
-
-![Jira](https://img.shields.io/badge/Jira-%230A0FFF.svg?style=flat-square&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-%23172BF4.svg?style=flat-square&logo=confluence&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat-square&logo=notion&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
----
-
-### ⚡ Recent Activity
-
-- 🔁 Published **[handofflens](https://github.com/rubak714/handofflens)** - where work waits between teams, with a weekly brief `2026-12`
-- 🎣 Published **[spam-detector-api](https://github.com/rubak714/spam-detector-api)** - scam messages, with the words behind each verdict `2026-12`
-- 🔎 Published **[ask-your-pdfs](https://github.com/rubak714/ask-your-pdfs)** - answers from your own PDFs, with the sentence marked `2026-12`
-- 🏅 Earned **[Microsoft Certified: Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/9A3AB87CB930C9A4?sharingId=540EF4559245D902)** `2026-08`
-- 🏅 Earned **[HashiCorp Certified: Terraform Associate (004)](https://www.credly.com/badges/4cbcf82b-53d2-4b27-b8a3-acea9ab9c0d6)** `2026-06`
-- ☁️ Updated **[azure-system-administration](https://github.com/rubak714/azure-system-administration)** - seven hands-on Azure administration labs `2026-07-16`
-- 🏗️ Updated **[ephemeral-environments-on-aws](https://github.com/rubak714/ephemeral-environments-on-aws)** - a fresh AWS environment for every pull request `2026-07-12`
-- 🤖 Published **[fairness-audit-ai](https://github.com/rubak714/fairness-audit-ai)** - fairness metrics and a counterfactual probe for language models `2026-07`
-- 🧪 Published **[azure-mlops-llmops-platform](https://github.com/rubak714/azure-mlops-llmops-platform)** - MLflow tracking and prompt versioning `2026-05`
-- 🏅 Earned **Microsoft Certified: Azure Fundamentals (AZ-900)** `2026-05-13`
-- 📦 Pushed to **[rubak714/rubak714](https://github.com/rubak714/rubak714)** `2026-05-17`
-- ⭐ Starred **[Azure-Samples/azure-ad-workload-identity](https://github.com/Azure-Samples/azure-ad-workload-identity)** `2026-04-17`
-
----
-
-[![](https://visitcount.itsvg.in/api?id=rubak714&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🔬 Research and experience
+
+<table>
+<tr><th width="210" align="left">Where</th><th width="330" align="left">What I did</th><th width="310" align="left">What came out</th></tr>
+<tr><td valign="top">🎓 <b>TH Köln</b><br>Master's thesis<br>2024 to 2025</td><td valign="top">Compared seven ways to fill gaps in health survey data, from simple statistics to the generative models GAIN and VAE. Test data never leaked into the training.</td><td valign="top">Thesis grade 1.5. The project before it became a <a href="https://doi.org/10.57684/COS-1240">first-author workshop paper</a>.</td></tr>
+<tr><td valign="top">🔬 <b>CECAD Research Center</b><br>University of Cologne, research intern<br>Sep 2023 to Feb 2024</td><td valign="top">Marked cell parts in microscope pictures, so that an AI could learn from them. Helped to build the Python window that people use to run it.</td><td valign="top">Second author of the <a href="https://doi.org/10.1016/j.bspc.2025.107762">MitoSkel article</a> (Elsevier, 2025).</td></tr>
+<tr><td valign="top">🏢 <b>Detecon International</b><br>Deutsche Telekom, internship<br>Sep 2022 to Mar 2023</td><td valign="top">Kubernetes tasks in a network automation lab, as part of an AI and MLOps topic. Automatic tests in Python.</td><td valign="top">Terraform on Google Cloud, AWS and Azure, with one task that I started myself.</td></tr>
+</table>
+
+## 🧰 Skills
+
+In the order in which I want to use them at work.
+
+**1. AI and language models** \
+Used in my projects, together with an AI assistant.
+
+![RAG](assets/skills/rag.svg)
+![AI agents](assets/skills/ai-agents.svg)
+![MCP](assets/skills/mcp.svg)
+![Prompt versioning](assets/skills/prompt-versioning.svg)
+![LLM evaluation](assets/skills/llm-evaluation.svg)
+![Embeddings](assets/skills/embeddings.svg)
+![Ollama](assets/skills/ollama.svg)
+![Chroma](assets/skills/chroma.svg)
+
+**2. Machine learning** \
+From my thesis, my research internship and courses.
+
+![Python](assets/skills/python.svg)
+![scikit-learn](assets/skills/scikit-learn.svg)
+![TensorFlow](assets/skills/tensorflow.svg)
+![PyTorch](assets/skills/pytorch.svg)
+![Autoencoders](assets/skills/autoencoders.svg)
+![GAIN and VAE](assets/skills/gain-and-vae.svg)
+![Pandas](assets/skills/pandas.svg)
+![NumPy](assets/skills/numpy.svg)
+![MLflow](assets/skills/mlflow.svg)
+![OpenCV](assets/skills/opencv.svg)
+
+**3. Data and software**
+
+![SQL](assets/skills/sql.svg)
+![FastAPI](assets/skills/fastapi.svg)
+![Flask](assets/skills/flask.svg)
+![Streamlit](assets/skills/streamlit.svg)
+![pytest](assets/skills/pytest.svg)
+![PostgreSQL](assets/skills/postgresql.svg)
+![SQLite](assets/skills/sqlite.svg)
+![MySQL](assets/skills/mysql.svg)
+![SQL Server](assets/skills/sql-server.svg)
+![MongoDB](assets/skills/mongodb.svg)
+![Power BI](assets/skills/power-bi.svg)
+![Go](assets/skills/go.svg)
+
+**4. Cloud and automation** \
+Certified in Azure and Terraform.
+
+![Azure](assets/skills/azure.svg)
+![Terraform](assets/skills/terraform.svg)
+![Docker](assets/skills/docker.svg)
+![GitHub Actions](assets/skills/github-actions.svg)
+![Kubernetes](assets/skills/kubernetes.svg)
+![Helm](assets/skills/helm.svg)
+![AWS](assets/skills/aws.svg)
+![Google Cloud](assets/skills/google-cloud.svg)
+![Bicep](assets/skills/bicep.svg)
+![Ansible](assets/skills/ansible.svg)
+![Grafana](assets/skills/grafana.svg)
+![Prometheus](assets/skills/prometheus.svg)
+![Jenkins](assets/skills/jenkins.svg)
+![GitLab CI](assets/skills/gitlab-ci.svg)
+
+<details>
+<summary>🖥️ Also learned: systems, networks and security</summary>
+
+<br>
+
+- **Systems:** Linux, Windows Server, Active Directory, Entra ID, Microsoft 365, Intune, PowerShell, Bash, Nginx, Apache, Vagrant
+- **Networks:** routing, switching, VLANs, Cisco IOS, Wireshark
+- **Security and monitoring:** Splunk, Elastic, Datadog, SonarQube
+- **Working together:** Jira, Confluence, Notion, Postman
+
+This helps me when an AI tool has to run in a real company network.
+
+[![TryHackMe profile Birdybird00](assets/badges/tryhackme.svg)](https://tryhackme.com/p/Birdybird00)
+
+</details>
+
+## 🏅 Degrees, courses and certificates
+
+[![AZ-104, earned August 2026](assets/badges/az-104.svg)](https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/9A3AB87CB930C9A4?sharingId=540EF4559245D902)
+[![Terraform Associate, earned June 2026](assets/badges/terraform-associate.svg)](https://www.credly.com/badges/4cbcf82b-53d2-4b27-b8a3-acea9ab9c0d6)
+[![AZ-900, earned May 2026](assets/badges/az-900.svg)](https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/D7BB95205F89A886?sharingId=540EF4559245D902)
+
+### 🎓 Degree and awards
+
+<table>
+<tr><th width="430" align="left">Course</th><th width="250" align="left">Where</th><th width="170" align="left">Finished</th></tr>
+<tr><td valign="top">M.Sc. Communication Systems and Networks, final grade 1.7</td><td valign="top">TH Köln</td><td valign="top">2025</td></tr>
+<tr><td valign="top">DAAD STIBET graduation scholarship</td><td valign="top">TH Köln, chosen by a committee</td><td valign="top">2024</td></tr>
+<tr><td valign="top">Dean's List, B.Sc. Electrical, Electronic and Communication Engineering</td><td valign="top">MIST, Bangladesh</td><td valign="top">2016</td></tr>
+</table>
+
+### 🤖 AI, machine learning and data courses
+
+<table>
+<tr><th width="430" align="left">Course</th><th width="250" align="left">Where</th><th width="170" align="left">Finished</th></tr>
+<tr><td valign="top">Machine Learning on AWS (Technical)</td><td valign="top">AWS Partner training at Detecon</td><td valign="top">Mar 2023</td></tr>
+<tr><td valign="top"><a href="https://coursera.org/verify/M8GAUK66X27B">Image Noise Reduction with Autoencoders in TensorFlow</a></td><td valign="top">Coursera, guided project</td><td valign="top">Mar 2023</td></tr>
+<tr><td valign="top">Building Deep Learning Applications with Keras 2.0</td><td valign="top">LinkedIn Learning</td><td valign="top">Jan 2022</td></tr>
+<tr><td valign="top"><a href="https://coursera.org/verify/KJ73N5LYCVQS">Fake News Detection with Machine Learning</a></td><td valign="top">Coursera, guided project</td><td valign="top">Jan 2022</td></tr>
+<tr><td valign="top"><a href="https://coursera.org/verify/PCTGUYQJGXQT">Breast Cancer Prediction Using Machine Learning</a></td><td valign="top">Coursera, guided project</td><td valign="top">Jan 2022</td></tr>
+<tr><td valign="top"><a href="https://coursera.org/verify/24NW2WXU6SFZ">Data Analysis with Python</a></td><td valign="top">IBM on Coursera</td><td valign="top">Jan 2022</td></tr>
+</table>
+
+### ☁️ Cloud certificates (official exams)
+
+<table>
+<tr><th width="430" align="left">Course</th><th width="250" align="left">Where</th><th width="170" align="left">Finished</th></tr>
+<tr><td valign="top"><a href="https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/9A3AB87CB930C9A4?sharingId=540EF4559245D902">Microsoft Certified: Azure Administrator Associate (AZ-104)</a></td><td valign="top">Microsoft</td><td valign="top">Aug 2026</td></tr>
+<tr><td valign="top"><a href="https://www.credly.com/badges/4cbcf82b-53d2-4b27-b8a3-acea9ab9c0d6">HashiCorp Certified: Terraform Associate (004)</a></td><td valign="top">HashiCorp</td><td valign="top">Jun 2026</td></tr>
+<tr><td valign="top"><a href="https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/D7BB95205F89A886?sharingId=540EF4559245D902">Microsoft Certified: Azure Fundamentals (AZ-900)</a></td><td valign="top">Microsoft</td><td valign="top">May 2026</td></tr>
+</table>
+
+<details>
+<summary>📚 More courses: programming, cloud and networks</summary>
+
+<br>
+
+<table>
+<tr><th width="430" align="left">Course</th><th width="250" align="left">Where</th><th width="170" align="left">Finished</th></tr>
+<tr><td valign="top">Python Entry-Level Programmer (PCEP-30-02), preparation course</td><td valign="top">KodeKloud</td><td valign="top">Mar 2023</td></tr>
+<tr><td valign="top">Object-Oriented Programming in Python</td><td valign="top">DataCamp</td><td valign="top">Oct 2022</td></tr>
+<tr><td valign="top">Programming for Everybody (Getting Started with Python)</td><td valign="top">University of Michigan on Coursera</td><td valign="top">Aug 2020</td></tr>
+<tr><td valign="top">Full Stack Web Development</td><td valign="top">Shikhbe Shobai</td><td valign="top">Oct 2020</td></tr>
+<tr><td valign="top">GCP DevOps Project</td><td valign="top">KodeKloud</td><td valign="top">Feb 2024</td></tr>
+<tr><td valign="top">AWS Cloud Practitioner Essentials</td><td valign="top">AWS Partner training at Detecon</td><td valign="top">Oct 2022</td></tr>
+<tr><td valign="top">Containers on AWS (Technical)</td><td valign="top">AWS Partner training at Detecon</td><td valign="top">Sep 2022</td></tr>
+<tr><td valign="top">DevNet Associate</td><td valign="top">Cisco Networking Academy, TH Köln</td><td valign="top">Mar 2023</td></tr>
+<tr><td valign="top">CCNAv7: Enterprise Networking, Security, and Automation</td><td valign="top">Cisco Networking Academy, TH Köln</td><td valign="top">Jul 2022</td></tr>
+<tr><td valign="top">CCNAv7: Switching, Routing, and Wireless Essentials</td><td valign="top">Cisco Networking Academy, TH Köln</td><td valign="top">May 2022</td></tr>
+<tr><td valign="top">CCNAv7: Introduction to Networks</td><td valign="top">Cisco Networking Academy, TH Köln</td><td valign="top">Jan 2021</td></tr>
+<tr><td valign="top">Cybersecurity Essentials</td><td valign="top">Cisco Networking Academy, TH Köln</td><td valign="top">Nov 2020</td></tr>
+</table>
+
+Also: IEEE Women in Engineering, member (certificate from 2019), and Talentpool scholarships during school and college.
+
+</details>
+
+The certificate files are in [All-Certifications](https://github.com/rubak714/All-Certifications).
+
+## 📬 Say hello
+
+You have a junior role or an internship in AI or machine learning? Write to me on [LinkedIn](https://www.linkedin.com/in/rubkp110/). I am happy to show you a project, what works in it, and what does not.
