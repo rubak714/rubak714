@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "meta": {
     "version": "2.1.0",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "author": "Rubaiya",
     "github": "https://github.com/rubak714",
     "linkedin": "https://www.linkedin.com/in/rubkp110",
@@ -18,11 +18,11 @@
       "German (B1)",
       "Bengali (native)"
     ],
-    "profile": "Graduate AI and machine learning engineer with a cloud background"
+    "profile": "M.Sc. engineer for AI, data, cloud and projects, open to junior, entry-level and graduate positions"
   },
   "target_roles": [
     {
-      "title": "Junior AI Engineer / AI Engineering Intern",
+      "title": "AI engineering",
       "skills": [
         "Answering questions from documents with sources (RAG)",
         "AI agents with read-only tools (MCP)",
@@ -32,7 +32,7 @@
       "note": "Used in projects built together with an AI assistant"
     },
     {
-      "title": "Junior Machine Learning Engineer / ML Research Intern",
+      "title": "Machine learning",
       "skills": [
         "Benchmarking of imputation methods (Mean, KNN, MICE-Ridge, AE, DAE, VAE, GAIN)",
         "Experimental design and survey-disjoint cross-validation",
@@ -43,7 +43,7 @@
       ]
     },
     {
-      "title": "Junior MLOps Engineer",
+      "title": "MLOps",
       "skills": [
         "MLflow experiment tracking and model registration",
         "Fairness metrics and counterfactual probes for language models",
@@ -51,7 +51,7 @@
       ]
     },
     {
-      "title": "Junior Cloud and AI Engineer",
+      "title": "Cloud and IT operations",
       "skills": [
         "Azure AD / Entra ID — SSO, MFA, PIM, Conditional Access",
         "Azure Virtual Machines, scale sets & availability zones",
@@ -62,6 +62,24 @@
         "AWS (EC2, S3, IAM, VPC, CloudWatch)",
         "GCP (Compute Engine, GKE, Cloud IAM)"
       ]
+    },
+    {
+      "title": "Data, risk and business analysis",
+      "skills": [
+        "Python, Pandas, SQL",
+        "Comparing methods with fair tests and error metrics",
+        "Process analysis: where 24,644 real IT cases wait",
+        "Dashboards, presentations and market research"
+      ]
+    },
+    {
+      "title": "Project management, coordination and product",
+      "skills": [
+        "Project charter, work breakdown structure, Gantt schedule, milestones",
+        "Risk, change and stakeholder management",
+        "Leading a volunteer group (IEEE Women in Engineering, Chairperson)"
+      ],
+      "note": "Planning skills from the project management module of the Master's (group work, 2021)"
     }
   ],
   "scripting_and_automation": {
