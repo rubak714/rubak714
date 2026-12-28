@@ -2,9 +2,9 @@
 
 # Rubaiya Kabir Pranti
 
-**Graduate AI and Machine Learning Engineer · Bonn, Germany**
+**M.Sc. Engineer for AI, Data, Cloud and Projects · Bonn, Germany**
 
-![Terminal: junior AI and machine learning roles in Germany, M.Sc. from TH Köln with 1.7, machine learning thesis with 1.5, two peer-reviewed papers, skills in the order AI, machine learning, data, cloud](assets/terminal.svg)
+![Terminal: open to AI, data, cloud, operations and project roles, M.Sc. from TH Köln with 1.7, machine learning thesis with 1.5, two peer-reviewed papers, skills in AI, machine learning, data, cloud and planning](assets/terminal.svg)
 
 [![Website](assets/badges/website.svg)](https://rubak714.github.io/)
 [![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/rubkp110/)
@@ -15,20 +15,26 @@
 
 ## 👋 Hi, I am Rubaiya
 
-I build small AI tools, test them, and say openly what they can and cannot do.
+I build AI tools, look for answers in data, run things in the cloud, and plan the work around them. I test what I make, and I say openly what it can and cannot do.
 
 - 🎓 **Machine learning thesis at TH Köln.** I compared seven ways to repair data with missing values. Grade 1.5.
 - 📄 **Two peer-reviewed papers.** One of them is about an AI tool that finds tiny parts of cells in microscope pictures.
 - ☁️ **Certified in cloud.** Azure Administrator (AZ-104) and Terraform Associate. Many AI tools run there.
+- 📋 **Project management in my Master's.** As a team, we planned an energy system for an office building, from the first goal to the final handover.
 
-## 🎯 The job I am looking for
+## 🎯 Where I fit
 
-A first job or an internship in Germany. These titles fit me best:
+**Open to junior, entry-level and graduate positions in Germany.** Job titles change from company to company, so I would rather show you what I can do in a team:
 
-1. **AI:** Junior AI Engineer, AI Engineering Intern
-2. **Machine learning:** Junior Machine Learning Engineer, Applied Science or ML Research Intern
-3. **Cloud and AI:** Junior Cloud and AI Engineer, Junior MLOps Engineer
-4. **Software:** Software Engineering Intern, best in a team that works with AI
+<table>
+<tr><th width="210" align="left">In your team, I can</th><th width="330" align="left">For example in</th><th width="310" align="left">What I bring for it</th></tr>
+<tr><td valign="top">🛠️ <b>Build it</b></td><td valign="top">AI, machine learning, software</td><td valign="top">Machine learning thesis (1.5), two papers, and the AI projects below</td></tr>
+<tr><td valign="top">☁️ <b>Keep it running</b></td><td valign="top">Cloud, MLOps, IT operations</td><td valign="top">AZ-104 and Terraform certificates, Kubernetes tasks at Detecon</td></tr>
+<tr><td valign="top">📊 <b>Find out what the numbers say</b></td><td valign="top">Data, risk and business analysis</td><td valign="top">Seven methods compared in 60 test scenarios, and 24,644 real IT cases searched for delays</td></tr>
+<tr><td valign="top">🧭 <b>Bring people and plans together</b></td><td valign="top">Project management, project coordination, product</td><td valign="top">Project management in my Master's, agile teamwork at Detecon, and Chairperson of an IEEE student group</td></tr>
+</table>
+
+The same habit helps in all four: understand the problem, check the facts, and explain the result so that everybody can follow. Is your job somewhere in between? Good, I like it there.
 
 📍 Bonn, and I can move within Germany · 🇬🇧 English C1 · 🇩🇪 German B1, learning for B2
 
@@ -92,13 +98,14 @@ More: [Azure data platform](https://github.com/rubak714/azure-data-platform-terr
 <table>
 <tr><th width="210" align="left">Where</th><th width="330" align="left">What I did</th><th width="310" align="left">What came out</th></tr>
 <tr><td valign="top">🎓 <b>TH Köln</b><br>Master's thesis<br>2024 to 2025</td><td valign="top">Compared seven ways to fill gaps in health survey data, from simple statistics to the generative models GAIN and VAE. Test data never leaked into the training.</td><td valign="top">Thesis grade 1.5. The project before it became a <a href="https://doi.org/10.57684/COS-1240">first-author workshop paper</a>.</td></tr>
+<tr><td valign="top">📋 <b>TH Köln</b><br>Project management module<br>2021</td><td valign="top">Planned an energy management system for an office building, as group work: goals, work packages, schedule, purchasing, risks and changes.</td><td valign="top">A full project plan with nine milestones. It was a study project, so it was planned and not built.</td></tr>
 <tr><td valign="top">🔬 <b>CECAD Research Center</b><br>University of Cologne, research intern<br>Sep 2023 to Feb 2024</td><td valign="top">Marked cell parts in microscope pictures, so that an AI could learn from them. Helped to build the Python window that people use to run it.</td><td valign="top">Second author of the <a href="https://doi.org/10.1016/j.bspc.2025.107762">MitoSkel article</a> (Elsevier, 2025).</td></tr>
-<tr><td valign="top">🏢 <b>Detecon International</b><br>Deutsche Telekom, internship<br>Sep 2022 to Mar 2023</td><td valign="top">Kubernetes tasks in a network automation lab, as part of an AI and MLOps topic. Automatic tests in Python.</td><td valign="top">Terraform on Google Cloud, AWS and Azure, with one task that I started myself.</td></tr>
+<tr><td valign="top">🏢 <b>Detecon International</b><br>Deutsche Telekom, internship<br>Sep 2022 to Mar 2023</td><td valign="top">Kubernetes tasks in a network automation lab, as part of an AI and MLOps topic. Automatic tests in Python. Market research, presentations and dashboards.</td><td valign="top">Terraform on Google Cloud, AWS and Azure, with one task that I started myself.</td></tr>
 </table>
 
 ## 🧰 Skills
 
-In the order in which I want to use them at work.
+Grouped by topic. The order is not a ranking.
 
 **1. AI and language models** \
 Used in my projects, together with an AI assistant.
@@ -113,7 +120,7 @@ Used in my projects, together with an AI assistant.
 ![Chroma](assets/skills/chroma.svg)
 
 **2. Machine learning** \
-From my thesis, my research internship and courses.
+From my thesis, my research work at CECAD and courses.
 
 ![Python](assets/skills/python.svg)
 ![scikit-learn](assets/skills/scikit-learn.svg)
@@ -158,6 +165,16 @@ Certified in Azure and Terraform.
 ![Prometheus](assets/skills/prometheus.svg)
 ![Jenkins](assets/skills/jenkins.svg)
 ![GitLab CI](assets/skills/gitlab-ci.svg)
+
+**5. Projects and planning** \
+From the project management module in my Master's.
+
+![Project planning](assets/skills/project-planning.svg)
+![Work breakdown](assets/skills/work-breakdown.svg)
+![Gantt schedule](assets/skills/gantt-schedule.svg)
+![Risk management](assets/skills/risk-management.svg)
+![Change management](assets/skills/change-management.svg)
+![Stakeholders](assets/skills/stakeholders.svg)
 
 <details>
 <summary>🖥️ Also learned: systems, networks and security</summary>
@@ -240,4 +257,4 @@ The certificate files are in [All-Certifications](https://github.com/rubak714/Al
 
 ## 📬 Say hello
 
-You have a junior role or an internship in AI or machine learning? Write to me on [LinkedIn](https://www.linkedin.com/in/rubkp110/). I am happy to show you a project, what works in it, and what does not.
+You have a junior, entry-level or graduate position in AI, data, cloud, operations or projects? Or one that mixes them? Write to me on [LinkedIn](https://www.linkedin.com/in/rubkp110/). I am happy to show you a project, what works in it, and what does not.

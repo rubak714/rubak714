@@ -12,7 +12,7 @@ ASSETS = Path(__file__).resolve().parent.parent / "assets"
 SANS = "Segoe UI, Helvetica, Arial, sans-serif"
 MONO = "Cascadia Code, Fira Code, JetBrains Mono, Consolas, monospace"
 
-AI, ML, DATA, CLOUD, BASE = "#0F766E", "#9D3F68", "#6D28D9", "#1D4ED8", "#475569"
+AI, ML, DATA, CLOUD, PLAN, BASE = "#0F766E", "#9D3F68", "#6D28D9", "#1D4ED8", "#B45309", "#475569"
 
 SKILLS = {
     AI: ["RAG", "AI agents", "MCP", "Prompt versioning", "LLM evaluation", "Embeddings", "Ollama", "Chroma"],
@@ -22,6 +22,8 @@ SKILLS = {
            "MongoDB", "Power BI"],
     CLOUD: ["Azure", "Terraform", "Docker", "GitHub Actions", "Kubernetes", "Helm", "AWS", "Google Cloud", "Bicep",
             "Ansible", "Grafana", "Prometheus", "Jenkins", "GitLab CI"],
+    PLAN: ["Project planning", "Work breakdown", "Gantt schedule", "Risk management", "Change management",
+           "Stakeholders"],
 }
 
 # file name: (left text, right text, colour of the right side)
@@ -62,7 +64,7 @@ def badge(left, right, colour):
 TERMINAL = [
     ("$", "whoami"),
     ("name", "Rubaiya Kabir Pranti", "#E6F1FA"),
-    ("goal", "junior AI and machine learning roles in Germany", "#5EEAD4"),
+    ("goal", "open to AI, data, cloud, operations and project roles", "#5EEAD4"),
     ("degree", "M.Sc. Communication Systems and Networks, TH Köln, 1.7", "#F5C842"),
     ("thesis", "seven ways to repair missing data with ML, grade 1.5", "#F5C842"),
     ("papers", "2 peer-reviewed: Elsevier 2025, VIMS workshop 2024", "#F5C842"),
@@ -71,7 +73,8 @@ TERMINAL = [
     ("2 ml", "scikit-learn · TensorFlow · PyTorch · autoencoders", "#7AB8E8"),
     ("3 data", "Python · SQL · Pandas · FastAPI · pytest", "#7AB8E8"),
     ("4 cloud", "Azure (AZ-104) · Terraform (certified) · Docker", "#7AB8E8"),
-    ("$", "./start_first_job.sh"),
+    ("5 plan", "work packages · schedule · risks · stakeholders", "#7AB8E8"),
+    ("$", "./ready_to_start.sh"),
 ]
 
 
