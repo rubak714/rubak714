@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T12:40:08.994302Z",
+  "generated_at": "2026-12-28T15:35:11.774331Z",
   "summary": {
-    "healthy": 3,
-    "total": 5,
-    "status": "degraded"
+    "healthy": 15,
+    "total": 15,
+    "status": "healthy"
   },
   "checks": [
     {
@@ -11,35 +11,105 @@
       "url": "https://github.com/rubak714",
       "status": 200,
       "healthy": true,
-      "checked_at": "2026-12-27T12:40:07.327206Z"
+      "checked_at": "2026-12-28T15:35:02.768046Z"
     },
     {
-      "name": "Azure IaC Foundation",
-      "url": "https://github.com/rubak714/azure-iac-foundation",
-      "status": 404,
-      "healthy": false,
-      "checked_at": "2026-12-27T12:40:07.503545Z"
-    },
-    {
-      "name": "Enterprise AD Lab",
-      "url": "https://github.com/rubak714/enterprise-helpdesk-ad-lab",
+      "name": "Website",
+      "url": "https://rubak714.github.io/",
       "status": 200,
       "healthy": true,
-      "checked_at": "2026-12-27T12:40:08.223794Z"
+      "checked_at": "2026-12-28T15:35:02.968186Z"
     },
     {
-      "name": "DevOps Platform",
-      "url": "https://github.com/rubak714/devops-production-platform",
+      "name": "ask-your-pdfs",
+      "url": "https://github.com/rubak714/ask-your-pdfs",
       "status": 200,
       "healthy": true,
-      "checked_at": "2026-12-27T12:40:08.890864Z"
+      "checked_at": "2026-12-28T15:35:03.637123Z"
     },
     {
-      "name": "TryHackMe Profile",
-      "url": "https://tryhackme.com/p/Birdybird00",
-      "status": 429,
-      "healthy": false,
-      "checked_at": "2026-12-27T12:40:08.994163Z"
+      "name": "opslens-mcp-incident-copilot",
+      "url": "https://github.com/rubak714/opslens-mcp-incident-copilot",
+      "status": 200,
+      "healthy": true,
+      "checked_at": "2026-12-28T15:35:04.379367Z"
+    },
+    {
+      "name": "wardmatch",
+      "url": "https://github.com/rubak714/wardmatch",
+      "status": 200,
+      "healthy": true,
+      "checked_at": "2026-12-28T15:35:05.058886Z"
+    },
+    {
+      "name": "lunchlever",
+      "url": "https://github.com/rubak714/lunchlever",
+      "status": 200,
+      "healthy": true,
+      "checked_at": "2026-12-28T15:35:05.850959Z"
+    },
+    {
+      "name": "recallroute",
+      "url": "https://github.com/rubak714/recallroute",
+      "status": 200,
+      "healthy": true,
+      "checked_at": "2026-12-28T15:35:06.661957Z"
+    },
+    {
+      "name": "aislerank",
+      "url": "https://github.com/rubak714/aislerank",
+      "status": 200,
+      "healthy": true,
+      "checked_at": "2026-12-28T15:35:07.263927Z"
+    },
+    {
+      "name": "spam-detector-api",
+      "url": "https://github.com/rubak714/spam-detector-api",
+      "status": 200,
+      "healthy": true,
+      "checked_at": "2026-12-28T15:35:08.039268Z"
+    },
+    {
+      "name": "azure-mlops-llmops-platform",
+      "url": "https://github.com/rubak714/azure-mlops-llmops-platform",
+      "status": 200,
+      "healthy": true,
+      "checked_at": "2026-12-28T15:35:08.755344Z"
+    },
+    {
+      "name": "fairness-audit-ai",
+      "url": "https://github.com/rubak714/fairness-audit-ai",
+      "status": 200,
+      "healthy": true,
+      "checked_at": "2026-12-28T15:35:09.437138Z"
+    },
+    {
+      "name": "handofflens",
+      "url": "https://github.com/rubak714/handofflens",
+      "status": 200,
+      "healthy": true,
+      "checked_at": "2026-12-28T15:35:10.128469Z"
+    },
+    {
+      "name": "invoice-review-desk",
+      "url": "https://github.com/rubak714/invoice-review-desk",
+      "status": 200,
+      "healthy": true,
+      "checked_at": "2026-12-28T15:35:10.743699Z"
+    },
+    {
+      "name": "ephemeral-environments-on-aws",
+      "url": "https://github.com/rubak714/ephemeral-environments-on-aws",
+      "status": 200,
+      "healthy": true,
+      "checked_at": "2026-12-28T15:35:11.382251Z"
+    },
+    {
+      "name": "azure-system-administration",
+      "url": "https://github.com/rubak714/azure-system-administration",
+      "status": 200,
+      "healthy": true,
+      "checked_at": "2026-12-28T15:35:11.774088Z"
     }
   ]
 }
