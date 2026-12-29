@@ -14,16 +14,6 @@ MONO = "Cascadia Code, Fira Code, JetBrains Mono, Consolas, monospace"
 
 AI, ML, DATA, CLOUD, BASE = "#0F766E", "#9D3F68", "#6D28D9", "#1D4ED8", "#475569"
 
-SKILLS = {
-    AI: ["RAG", "AI agents", "MCP", "Prompt versioning", "LLM evaluation", "Embeddings", "Ollama", "Chroma"],
-    ML: ["Python", "scikit-learn", "TensorFlow", "PyTorch", "Autoencoders", "GAIN and VAE", "Pandas", "NumPy",
-         "MLflow", "OpenCV"],
-    DATA: ["SQL", "FastAPI", "Flask", "Streamlit", "pytest", "PostgreSQL", "SQLite", "MySQL", "SQL Server",
-           "MongoDB", "Power BI"],
-    CLOUD: ["Azure", "Terraform", "Docker", "GitHub Actions", "Kubernetes", "Helm", "AWS", "Google Cloud", "Bicep",
-            "Ansible", "Grafana", "Prometheus", "Jenkins", "GitLab CI"],
-}
-
 # file name: (left text, right text, colour of the right side)
 BADGES = {
     "website": ("Website", "rubak714.github.io", AI),
@@ -35,10 +25,6 @@ BADGES = {
     "terraform-associate": ("Terraform Associate", "Jun 2026", DATA),
     "az-900": ("AZ-900", "May 2026", CLOUD),
 }
-
-
-def slug(text):
-    return text.lower().replace(" ", "-")
 
 
 def width(text):
@@ -62,7 +48,7 @@ def badge(left, right, colour):
 TERMINAL = [
     ("$", "whoami"),
     ("name", "Rubaiya Kabir Pranti", "#E6F1FA"),
-    ("goal", "junior AI and machine learning roles in Germany", "#5EEAD4"),
+    ("goal", "junior and graduate engineering roles in Germany", "#5EEAD4"),
     ("degree", "M.Sc. Communication Systems and Networks, TH Köln, 1.7", "#F5C842"),
     ("thesis", "seven ways to repair missing data with ML, grade 1.5", "#F5C842"),
     ("papers", "2 peer-reviewed: Elsevier 2025, VIMS workshop 2024", "#F5C842"),
@@ -104,13 +90,9 @@ def terminal():
 
 
 def main():
-    for folder in ("badges", "skills"):
-        (ASSETS / folder).mkdir(parents=True, exist_ok=True)
+    (ASSETS / "badges").mkdir(parents=True, exist_ok=True)
     for name, parts in BADGES.items():
         (ASSETS / "badges" / f"{name}.svg").write_text(badge(*parts), encoding="utf-8")
-    for colour, names in SKILLS.items():
-        for name in names:
-            (ASSETS / "skills" / f"{slug(name)}.svg").write_text(badge(name, "", colour), encoding="utf-8")
     (ASSETS / "terminal.svg").write_text(terminal(), encoding="utf-8")
 
 
